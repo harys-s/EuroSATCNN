@@ -1,6 +1,4 @@
-"""The CNN architecture. Imported by notebook 02 (training), notebook 03 (evaluation) and the app,
-so the saved weights (models/eurosat_cnn.pt) can always be loaded back into the same network.
-"""
+#I have trained many many CNNs before mostly for the purpose of pose estimation and this is my first attempt at building one. Happy with result, but can be better for some class confusion. 
 import torch.nn as nn
 
 
